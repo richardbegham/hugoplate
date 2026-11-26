@@ -4,7 +4,7 @@ image: "featured.jpg"
 date: 30 oct 2026
 draft: false
 language: en
-weight: 111
+weight: 51
 description: "Brooklands Museum Members Talks."
 summary: "Brooklands Museum Members Talks."
 ---

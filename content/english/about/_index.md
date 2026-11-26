@@ -145,7 +145,7 @@ To find out much, much, more about his past work you can {{< button label="Explo
 
 What was once a small collection of {{< button label="Lights!" link="/currently/lights" class="animated" >}} has recently grown considerably!
 
-His side-interests include Designing and Making 3D-Printed things, and occasionally taking his big camera with a ridiculously big lens to [Airshows](https://www.flickr.com/ftsphoto "Airshows") _(on Flickr)_
+His side-interests include Designing and Making 3D-Printed things, and occasionally taking his big camera with a ridiculously big lens to {{< button label="Airshows (on Flickr)" link="https://www.flickr.com/ftsphoto" style="outline" >}}
 
 If you have a project that you think he could help you with, then please {{< button label="Get in Contact" link="/contact" class="animated" >}}
 
