@@ -28,6 +28,7 @@ He is based near Windsor, just outside London, UK, and is currently seeking new 
 Thanks to his Irish citizenship he is able to freely move about and work in both the UK and the EU.
 
 ## Skillset (Tabbed view)
+
 {{< tabs >}}
 {{< tab "Multi-Camera" >}}
 
@@ -102,7 +103,7 @@ Thanks to his Irish citizenship he is able to freely move about and work in both
 ### General approach
 
 - Flexible responses to dynamic requirements.
-  -  Anticipation of likely unrehearsed changes
+  - Anticipation of likely unrehearsed changes
 - Always listening to the client(s)
   - Whilst being honest where resources/time/physics constrain how much can be delivered.
 - Always aiming to be within Budget
@@ -138,16 +139,19 @@ Equipment failure in a high-pressure, real-time environment is be expected - but
 
 ## Site Navigation
 
-For some of what he's up to now (where this can be discussed) have a peak at {{< button label="...Current Activity" link="/currently" class="animated" >}}>
+For some of what he's up to now (where this can be discussed) have a peak at {{< button label="...Current Activity" link="/currently" class="animated" >}}
 
-To find out much, much, more about his past work you can {{< button label="Explore Previous Productions..." link="/previously" class="animated" >}}
+To find out much, much, more about his past work you can {{< button label="Explore Previous Productions..." link="/previously" class="animated" >}}{{< sidenote >}}...probably far too much{{< /sidenote >}}
 
-His side-interests include Designing and Making {{< button label="3D-Printed LED lights" link="/3D" class="animated" >}} amongst other things.
+What was once a small collection of {{< button label="Lights!" link="/currently/lights" class="animated" >}} has recently grown considerably!
+
+His side-interests include Designing and Making 3D-Printed things, and occasionally taking his big camera with a ridiculously big lens to [Airshows](https://www.flickr.com/ftsphoto "Airshows") _(on Flickr)_
 
 If you have a project that you think he could help you with, then please {{< button label="Get in Contact" link="/contact" class="animated" >}}
 
 ## Where's Wally?
 
+Random pictures of Richard on Set - and sometimes on Air!
 {{< gallery2 dir="/images/gallery/Wally/"  >}}
 
 <hr>
