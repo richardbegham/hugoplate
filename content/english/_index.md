@@ -17,12 +17,25 @@ features:
       label: "🚀 Click / Press / Lick here to find out lots more! 🚀"
       link: "about"
       class: "animated" 
+  - title: "Lights Lights Lights!"
+    image: "images/lights/excited-lights.jpg"
+    content: "There's now a lot more lights immediatly to hand. It kinda accidentally happened..."
+    bulletpoints:
+      - "A substantial collection of Gemini 1x1 Soft and Astra 6X"
+      - "QuasarScience Colorfade Tubes"
+      - "Battery Uplighters"
+      - "And various other lights"
+    button:
+      enable: true
+      label: "💡 More informmation here 💡"
+      link: "about"
+      class: "animated" 
   - title: "Under Construction"
     image: "images/Under-Construction-big.png"
-    content: "There's been a _lot_ to add to this site, and that takes time to get right. Will get there eventually..."
+    content: "There's been a _lot_ to add to this site, and it has taken a long time to takes time to get this far - and there's plenty that needs revisiting and much more to add. Will get there eventually..."
     bulletpoints:
       - "So please keep checking back for more!"
-      - "Last major update : Friday 6th November 2026"
+      - "Last major update : Sunday 29th November 2026"
     button:
       enable: true
       label: "🚀 This way! 🚀"
@@ -37,18 +50,7 @@ features:
       - "Where possible, _Tabbed views_ are used throughout this site to flip between related information -  and to reduce lengthy scrolling!"
       - "_Educational notes_ indicates detailed technical information about past productions - which might be of some interest to students of television lighting techniques."
       - "Finally, **Dark Mode** can be toggled on/off in the top right corner.<br>(However, We think it looks best in Dark Mode)"
-    button:
-      enable: true
-      label: "🚀 Previously 🚀"
-      link: "previously"
-      class: "animated" 
-  - title: "AI Content"
-    image: "images/Under-Construction-banner.jpg"
-    content: "This image is one of a very small number of bespoke illustrative gen-AI imagery content used on this site."
-    bulletpoints:
-      - "It's pretty obviously AI, but we just thought we'd take the opportunity to both point what an impressive _(although full of impossibilities)_ image it is from a very basic prompt, and then to link to our disclosure statement."
-      - "Except where explicitly stated, all the still images are real - as to be imperfect, is to be human..."
-      - "All video content is unmodified. ...Although if we could, that Britney debut from 1999..."
+      - "A certain amount of AI has been used to produce the site navigation graphics. All Show photos are untouched, of course. For more information, please see the AI section."
     button:
       enable: true
       label: "Full AI Disclosure statesment"
