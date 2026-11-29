@@ -1,0 +1,17 @@
+{{- $src := .Src -}}
+{{- $alt := .Alt | default "" -}}
+{{- $class := .Class | default "" -}}
+
+<div class="neon-rainbow-wrapper {{ $class }}">
+  {{- if templates.Exists "partials/image.html" -}}
+    {{/* Reuse your theme's responsive image partial if present */}}
+    {{ partial "image" (dict
+      "Src" $src
+      "Alt" $alt
+      "DisplayXL" .DisplayXL
+      "DisplayLG" .DisplayLG
+      "DisplayMD" .DisplayMD
+      "Class" "w-full h-auto block rounded-[8px]"
+    ) }}
+  {{- end -}}
+</div>

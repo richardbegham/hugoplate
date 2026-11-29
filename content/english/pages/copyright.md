@@ -14,24 +14,21 @@ draft: false
 
 ### Ownership
 
-All public content available on **www.lightingdir.com** was Created, Designed, and Produced by **Richard Bowles** (2026). This site serves as a professional portfolio and a historical resource for the lighting community.
+All public content, except as indicated, available on **www.lightingdir.com** was Created, Designed, and Produced by **Richard Bowles** (2026). This site serves as a professional portfolio and a historical resource for the lighting community.
 
-### AI
-
-See the [gen-AI disclosure]("AI")  page.
+In particularly, Richard would like to acknowledge the fantastic photograhy of Gerry Alexis on Sky Sessions I and II. 
 
 ### Technical Information & Drawings, Production and Behind-the-Scenes Photographs
 
-- Any technical drawings, sketches, or diagrams included here were created by Richard Bowles.
-- No plans are given for any current Productions (even if currently inactive).
-- Please note that standard industry contracts dictate that the Copyright of production drawings and images is held by the Broadcaster or Production Company concerned, and not by the Lighting Designer, Console Operator, or Lighting Technician who created them.
+- Any technical drawings, sketches, renders, magic sheets, or other diagrams included here were entirely created at the time by Richard Bowles.
+- All such drawings are for historical discontinued productions, no plans are given for any current or rested Production
+- However, please note that standard industry contracts dictate that, in general, the Copyright and Ownership of Production drawings and images is held by the Broadcaster or Production Company, not by any individual, so nothing here should be construed as an attempt to assert Copyright away from those Companies.
 
+### Reproduction
 
-#### Reproduction
+- Content may not be reproduced in any form other than on the website www.lightingdir.com, except as specified in the next section.
 
-- Content may not be reproduced in any form other than on the website www.lightingdir.com, except for Educational use by 
-
-#### Exceptions
+### Reproduction Exceptions
 
 - Permission is granted for **Fair Dealing** (as defined by the UK Copyright, Designs and Patents Act 1988) / **Permitted Use for Teaching** (EU) / **Fair Use (USA)** for the purposes of Private study, Non-commercial research, Criticism, or Review.
 - In addition, under the same basis, Eductational Establishments may use content internally; provided that full credit and links are given to **www.lightingdir.com and Richard Bowles**.
@@ -49,10 +46,14 @@ Website theme is derived from the Open-Source [Hugoplate by Zeon Studio](https:/
 
 Website is powered by [Hugo](https://gohugo.io), and is hosted by [Cloudflare](https://cloudflare.com).
 
+Any New or Modified CSS, HTML, Markdown, and Graphics has been solely created by Richard Bowles - with of course the invaluable help of wisdom of crowds (the interenet), and occasionally helped, and equally hindered, by the advice of AI (Free Tiers of Gemini and ChatGPT). See the [gen-AI disclosure]("AI") page for detailed information on image creation.
+
 Fonts used are :
+
 - [Budmo Jjiggler](https://www.1001freefonts.com/budmo-jiggler.font) : Big Headlines
 - [Noto Sans](https://fonts.google.com/noto/specimen/Noto+Sans?preview.script=Latn) : Main Text
 - [Michroma](https://fonts.google.com/specimen/Michroma?preview.script=Latn) : Other Headlines
+- [Fredoka One](https://fonts.google.com/specimen/Fredoka)) : Animated Buttons
 
 {{<image src="images/404torch.jpg" caption="" alt="a beam of light" height="" width="" position="center" class="img-fluid" >}}
 

@@ -119,11 +119,18 @@ All AI image creations and modifications were done using standard free-tier [Goo
 > make a cartoon resolution 800x440 of an ancient scroll with list of unreadable writing apart from the title at the top reading "Past Shows" - the scroll should be on a pedestal in the middle of a tv studio surround by blue and gold beams
 {{< /notice >}}
 
+### Lights
+
+{{< notice "quote" >}}
+> turn this into a excited cartoon with beams of blue and gold light
+{{< /notice >}}
 ### and, of course, THIS PAGE!
 
 {{< notice "quote" >}}
 > draw a cartoon of a robot with blue and gold beams of light burst in all directions from its exploding head
 {{< /notice >}}
+
+## Bet you regret asking now...
 
 ## That's quite enought of that, thankyou
 <hr>
@@ -131,3 +138,5 @@ All AI image creations and modifications were done using standard free-tier [Goo
 - {{< button label="Home" link="/" class="animated" >}}
 {{< button label="About" link="/about" class="animated" >}}
 {{< button label="Get in Touch" link="/contact"  class="animated" >}}
+{{< button label="Explore Previous Productions..." link="/previously" class="animated">}}
+{{< button label="...And discover the Present" link="/currently" class="animated" >}}

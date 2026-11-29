@@ -95,6 +95,11 @@ span.sidenote small {
   src: url('/fonts/budmo-jiggler.woff2') format('woff2');
 }
 
+@font-face {
+  font-family: "fredoka-one";
+  src: url('/fonts/fredoka-one.woff2') format('woff2');
+}
+
 h1 {
   font-family: 'budmo-jiggler', sans-serif;
   color: #ffe;
@@ -130,8 +135,8 @@ h2 {
   text-shadow: 
     0 0 3px #000,
     0 0 5px #fff,
-    0 0 14px #09b,
-    0 0 30px #0bd;
+    0 0 12px #09b,
+    0 0 20px #0bd;
 }
 
 h2::after {
@@ -174,6 +179,66 @@ h2::after {
   }
 }
 
+@property --angle {
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: false;
+}
+
+.neon-rainbow-wrapper {
+  position: relative;
+  z-index: 0; /* Keeps glow above section bg-gradient */
+  display: block;
+  width: 100%;
+  border-radius: 6px;
+  padding: 4px;
+  background: conic-gradient(
+    from var(--angle),
+    #0000ff,
+    #0000ff,
+    #0000ff,
+    #ffffff,
+    #0000ff,
+    #0000ff,
+    #0000ff,
+    #ffffff,
+    #0000ff,
+    #0000ff,
+    #0000ff,
+    #ffaa00,
+    #0000ff,
+    #ffaa00,
+    #0000ff
+  );
+  animation: rotate-rainbow 13s linear infinite;
+}
+
+.neon-rainbow-wrapper::before {
+  content: "";
+  position: absolute;
+  inset: -8px;
+  z-index: -1;
+  border-radius: 16px;
+  background: inherit;
+  filter: blur(16px);
+  opacity: 0.85;
+}
+
+.neon-rainbow-wrapper img,
+.neon-rainbow-wrapper picture {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+@keyframes rotate-rainbow {
+  to {
+    --angle: 360deg;
+  }
+}
+
+
 h3 {
   color: black;
   text-shadow: 
@@ -182,3 +247,87 @@ h3 {
     0 0 8px #e60;
 }
 
+.section {
+  @apply py-24 xl:py-8;
+}
+
+.section-sm {
+  @apply py-16 xl:py-4;
+}
+
+  /* Main Cartoon Button */
+  .cartoon-btn {
+    position: relative;
+    z-index: 1;
+    font-family: 'Fredoka One', 'Comic Sans MS', cursive, sans-serif;
+    font-size: 1.65rem;
+    letter-spacing: 0.5px;
+    color: #ffffff;
+    text-shadow: 
+      -2px -2px 0 #141824,  
+       2px -2px 0 #141824,
+      -2px  2px 0 #141824,
+       2px  2px 0 #141824,
+       0px  4px 0 #141824;
+    padding: 6px 66px;
+    border: 4px solid #141824;
+    border-radius: 22px;
+    cursor: pointer;
+    overflow: hidden;
+    
+    /* Vibrant Electric Blue & Gold Cartoon Gradient */
+    background: linear-gradient(135deg, #0072ff 0%, #0022ff 55%, #ffb703 100%);
+    
+    /* Comic-book hard shadow + inner top highlight + outer glow */
+    box-shadow: 
+      0 8px 0 #141824,
+      0 14px 28px rgba(0, 195, 255, 0.55),
+      inset 0 4px 0 rgba(255, 255, 255, 0.55);
+      
+    transition: transform 0.15s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.15s ease;
+  }
+
+  /* Highlighting "NEW" in bright gold */
+  .cartoon-btn span {
+    color: #ffe600;
+  }
+
+  /* Glossy light-sweep sheen across the button */
+  .cartoon-btn::before {
+    content: "";
+    position: absolute;
+    top: -50%;
+    left: -75%;
+    width: 50%;
+    height: 200%;
+    background: linear-gradient(
+      to right,
+      rgba(255, 255, 255, 0) 0%,
+      rgba(255, 255, 255, 0.65) 50%,
+      rgba(255, 255, 255, 0) 100%
+    );
+    transform: rotate(25deg);
+    animation: lightSweep 3.5s ease-in-out infinite;
+  }
+
+  /* Interactive Hover & Active States */
+  .cartoon-btn:hover {
+    transform: scale(1.07);
+    box-shadow: 
+      0 10px 0 #141824,
+      0 18px 36px rgba(255, 215, 0, 0.7),
+      inset 0 4px 0 rgba(255, 255, 255, 0.75);
+  }
+
+  .cartoon-btn:active {
+    transform: translateY(6px) scale(0.98);
+    box-shadow: 
+      0 2px 0 #141824,
+      0 6px 14px rgba(0, 195, 255, 0.5),
+      inset 0 2px 0 rgba(255, 255, 255, 0.4);
+  }
+
+  @keyframes lightSweep {
+    0%, 60% { left: -75%; }
+    100% { left: 135%; }
+  }
