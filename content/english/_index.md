@@ -28,7 +28,7 @@ features:
     button:
       enable: true
       label: "💡 More informmation here 💡"
-      link: "about"
+      link: "lights"
       class: "animated" 
   - title: "Under Construction"
     image: "images/Under-Construction-big.png"
