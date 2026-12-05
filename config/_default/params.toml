@@ -58,7 +58,7 @@ exclude = []
 [search]
 enable = true
 primary_color = "#121252"
-include_sections = ["blog"]
+include_all_sections = true
 show_image = true
 show_description = true
 show_tags = true

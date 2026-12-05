@@ -135,7 +135,7 @@ All AI image creations and modifications were done using standard free-tier [Goo
 ## That's quite enought of that, thankyou
 <hr>
 
-- {{< button label="Home" link="/" class="animated" >}}
+{{< button label="Home" link="/" class="animated" >}}
 {{< button label="About" link="/about" class="animated" >}}
 {{< button label="Get in Touch" link="/contact"  class="animated" >}}
 {{< button label="Explore Previous Productions..." link="/previously" class="animated">}}

@@ -40,9 +40,14 @@ weight = 2
 [[footer]]
 name = "Privacy Policy"
 url = "/privacy-policy"
-weight = 3
+weight = 4
 
 [[footer]]
 name = "Copyright"
 url = "/copyright"
 weight = 3
+
+[[footer]]
+name = "Contract Terms"
+url = "/terms"
+weight = 5
